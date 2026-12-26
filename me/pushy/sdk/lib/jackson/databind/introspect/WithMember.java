@@ -1,0 +1,6 @@
+package me.pushy.sdk.lib.jackson.databind.introspect;
+
+/* JADX INFO: loaded from: classes2.dex */
+public interface WithMember<T> {
+    T withMember(AnnotatedMember annotatedMember);
+}

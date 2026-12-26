@@ -1,0 +1,92 @@
+package me.pushy.sdk.lib.jackson.databind.jsonFormatVisitors;
+
+import me.pushy.sdk.lib.jackson.databind.JavaType;
+import me.pushy.sdk.lib.jackson.databind.JsonMappingException;
+import me.pushy.sdk.lib.jackson.databind.SerializerProvider;
+
+/* JADX INFO: loaded from: classes2.dex */
+public interface JsonFormatVisitorWrapper extends JsonFormatVisitorWithSerializerProvider {
+    JsonAnyFormatVisitor expectAnyFormat(JavaType javaType) throws JsonMappingException;
+
+    JsonArrayFormatVisitor expectArrayFormat(JavaType javaType) throws JsonMappingException;
+
+    JsonBooleanFormatVisitor expectBooleanFormat(JavaType javaType) throws JsonMappingException;
+
+    JsonIntegerFormatVisitor expectIntegerFormat(JavaType javaType) throws JsonMappingException;
+
+    JsonMapFormatVisitor expectMapFormat(JavaType javaType) throws JsonMappingException;
+
+    JsonNullFormatVisitor expectNullFormat(JavaType javaType) throws JsonMappingException;
+
+    JsonNumberFormatVisitor expectNumberFormat(JavaType javaType) throws JsonMappingException;
+
+    JsonObjectFormatVisitor expectObjectFormat(JavaType javaType) throws JsonMappingException;
+
+    JsonStringFormatVisitor expectStringFormat(JavaType javaType) throws JsonMappingException;
+
+    public static class Base implements JsonFormatVisitorWrapper {
+        protected SerializerProvider _provider;
+
+        @Override // me.pushy.sdk.lib.jackson.databind.jsonFormatVisitors.JsonFormatVisitorWrapper
+        public JsonAnyFormatVisitor expectAnyFormat(JavaType javaType) throws JsonMappingException {
+            return null;
+        }
+
+        @Override // me.pushy.sdk.lib.jackson.databind.jsonFormatVisitors.JsonFormatVisitorWrapper
+        public JsonArrayFormatVisitor expectArrayFormat(JavaType javaType) throws JsonMappingException {
+            return null;
+        }
+
+        @Override // me.pushy.sdk.lib.jackson.databind.jsonFormatVisitors.JsonFormatVisitorWrapper
+        public JsonBooleanFormatVisitor expectBooleanFormat(JavaType javaType) throws JsonMappingException {
+            return null;
+        }
+
+        @Override // me.pushy.sdk.lib.jackson.databind.jsonFormatVisitors.JsonFormatVisitorWrapper
+        public JsonIntegerFormatVisitor expectIntegerFormat(JavaType javaType) throws JsonMappingException {
+            return null;
+        }
+
+        @Override // me.pushy.sdk.lib.jackson.databind.jsonFormatVisitors.JsonFormatVisitorWrapper
+        public JsonMapFormatVisitor expectMapFormat(JavaType javaType) throws JsonMappingException {
+            return null;
+        }
+
+        @Override // me.pushy.sdk.lib.jackson.databind.jsonFormatVisitors.JsonFormatVisitorWrapper
+        public JsonNullFormatVisitor expectNullFormat(JavaType javaType) throws JsonMappingException {
+            return null;
+        }
+
+        @Override // me.pushy.sdk.lib.jackson.databind.jsonFormatVisitors.JsonFormatVisitorWrapper
+        public JsonNumberFormatVisitor expectNumberFormat(JavaType javaType) throws JsonMappingException {
+            return null;
+        }
+
+        @Override // me.pushy.sdk.lib.jackson.databind.jsonFormatVisitors.JsonFormatVisitorWrapper
+        public JsonObjectFormatVisitor expectObjectFormat(JavaType javaType) throws JsonMappingException {
+            return null;
+        }
+
+        @Override // me.pushy.sdk.lib.jackson.databind.jsonFormatVisitors.JsonFormatVisitorWrapper
+        public JsonStringFormatVisitor expectStringFormat(JavaType javaType) throws JsonMappingException {
+            return null;
+        }
+
+        public Base() {
+        }
+
+        public Base(SerializerProvider serializerProvider) {
+            this._provider = serializerProvider;
+        }
+
+        @Override // me.pushy.sdk.lib.jackson.databind.jsonFormatVisitors.JsonFormatVisitorWithSerializerProvider
+        public SerializerProvider getProvider() {
+            return this._provider;
+        }
+
+        @Override // me.pushy.sdk.lib.jackson.databind.jsonFormatVisitors.JsonFormatVisitorWithSerializerProvider
+        public void setProvider(SerializerProvider serializerProvider) {
+            this._provider = serializerProvider;
+        }
+    }
+}

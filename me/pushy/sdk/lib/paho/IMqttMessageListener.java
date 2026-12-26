@@ -1,0 +1,6 @@
+package me.pushy.sdk.lib.paho;
+
+/* JADX INFO: loaded from: classes2.dex */
+public interface IMqttMessageListener {
+    void messageArrived(String str, MqttMessage mqttMessage) throws Exception;
+}
